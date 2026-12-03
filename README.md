@@ -1,4 +1,4 @@
-<a href="https://anandgowda2255w.github.io"><img src="banner.svg" width="100%" alt="Nagraj Anand. Generative AI and Python Backend Engineer."></a>
+<a href="https://anandgowda2255w.github.io"><img src="banner.svg" width="100%" alt="Anand Nagaraju. Generative AI and Python Backend Engineer."></a>
 
 Bilingual software engineer at Nichi-In Software Solutions in Bengaluru, India, specializing in generative AI applications and Python backend development. Working languages: English and Japanese (JLPT N3, studying for N2).
 
