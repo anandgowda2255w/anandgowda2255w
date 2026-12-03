@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Nagraj Anand. I build AI that answers questions about factory data.">
+<rect width="1200" height="300" rx="14" fill="#165e83"/>
+<g font-family="'Segoe UI','Hiragino Sans','Noto Sans JP',Helvetica,Arial,sans-serif" fill="#fff">
+<text x="64" y="132" font-size="68" font-weight="700" letter-spacing="-1">Nagraj Anand</text>
+<text x="66" y="188" font-size="27">I build AI that answers questions about factory data.</text>
+<text x="66" y="230" font-size="23" fill="#cfe6ea">製造データの質問に答えるAIを開発しています。</text>
+</g>
+<g fill="#5f9ab3"><path d="M860 236v-62a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v62zM920 236v-96a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v96zM980 236v-76a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v76zM1100 236v-112a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v112z"/></g>
+<path d="M1040 236V70a6 6 0 0 1 6-6h28a6 6 0 0 1 6 6v166z" fill="#ffc547"/>
+</svg>
