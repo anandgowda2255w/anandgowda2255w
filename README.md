@@ -1,6 +1,6 @@
-<a href="https://anandgowda2255w.github.io"><img src="banner.svg" width="100%" alt="Nagraj Anand. I build AI that answers questions about factory data."></a>
+<a href="https://anandgowda2255w.github.io"><img src="banner.svg" width="100%" alt="Nagraj Anand. Generative AI and Python Backend Engineer."></a>
 
-I'm a bilingual engineer at Nichi-In Software Solutions in Bengaluru. I write Python backends and generative AI applications, and I work in English and Japanese (JLPT N3, studying for N2).
+Bilingual software engineer at Nichi-In Software Solutions in Bengaluru, India, specializing in generative AI applications and Python backend development. Working languages: English and Japanese (JLPT N3, studying for N2).
 
 **[Portfolio](https://anandgowda2255w.github.io)** | **[日本語版ポートフォリオ](https://anandgowda2255w.github.io/?lang=ja)** | **[Email](mailto:anandsumi555@gmail.com)**
 
@@ -8,10 +8,10 @@ I'm a bilingual engineer at Nichi-In Software Solutions in Bengaluru. I write Py
 
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
-| **Manufacturing data AI assistant** | Answers everyday questions about production by choosing and running the right analysis | Python, FastAPI, PostgreSQL, Ollama |
-| **Document search and question answering** | Finds relevant passages in manufacturing documents and writes an answer from them | LangChain, LangGraph, pgvector, Docker |
-| **Exam management platform** | Generates, delivers and scores multiple-choice exams | React, Node.js, MongoDB |
-| **Carpool matching** | Matches drivers and riders by route and time | Django, React, MySQL |
+| **Manufacturing data AI assistant** | Analyzes equipment efficiency, downtime and production data from natural-language questions | Python, FastAPI, PostgreSQL, Ollama |
+| **Document search and question answering** | Retrieves relevant passages from manufacturing documents and generates answers from them | LangChain, LangGraph, pgvector, Docker |
+| **Exam management platform** | Generates, delivers and automatically scores multiple-choice exams | React, Node.js, MongoDB |
+| **Carpool matching** | Matches drivers and riders by origin, destination and time | Django, React, MySQL |
 
 ### Skills
 
