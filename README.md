@@ -10,7 +10,7 @@ I'm a bilingual engineer at Nichi-In Software Solutions in Bengaluru. I write Py
 | :-- | :-- | :-- |
 | **Manufacturing data AI assistant** | Answers everyday questions about production by choosing and running the right analysis | Python, FastAPI, PostgreSQL, Ollama |
 | **Document search and question answering** | Finds relevant passages in manufacturing documents and writes an answer from them | LangChain, LangGraph, pgvector, Docker |
-| **Exam management platform** | Generates, delivers and scores multiple-choice exams (team of four) | React, Node.js, MongoDB |
+| **Exam management platform** | Generates, delivers and scores multiple-choice exams | React, Node.js, MongoDB |
 | **Carpool matching** | Matches drivers and riders by route and time | Django, React, MySQL |
 
 ### Skills
